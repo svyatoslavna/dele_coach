@@ -1,0 +1,24 @@
+# Данные и ссылки на Google Sheets — хранятся отдельно
+guardrail_dataset.csv
+db_csv/
+google_tables/
+
+# Скачанные веса и артефакты модели
+dele_guardrail_model/
+
+# Локальная база и логи
+*.db
+*.sqlite
+*.sqlite3
+*.log
+
+# Python и Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Секреты и файлы macOS
+.env
+.DS_Store
