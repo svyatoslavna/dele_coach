@@ -11,7 +11,16 @@ from guardrail.inference import predict_guardrail
 
 from pathlib import Path
 
-YANDEX_CLOUD_FOLDER = "b1gmsks500mvu5ucaahj"
+import os
+from dotenv import load_dotenv
+
+PROJECT_ROOT = Path(__file__).resolve().parents[1]
+load_dotenv(PROJECT_ROOT / ".env")
+
+YANDEX_CLOUD_FOLDER = os.getenv("YANDEX_CLOUD_FOLDER")
+if not YANDEX_CLOUD_FOLDER:
+    raise RuntimeError("There is no YANDEX_CLOUD_FOLDER in .env")
+
 YANDEX_CLOUD_MODEL = "qwen4-35b-a3b/latest"
 RUBRIC_ID = "B1_WRITING"
 
