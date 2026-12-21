@@ -1,0 +1,9 @@
+openai
+torch
+transformers
+datasets
+evaluate
+accelerate
+numpy
+scikit-learn
+huggingface_hub

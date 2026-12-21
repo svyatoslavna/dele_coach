@@ -1,24 +1,55 @@
-# Данные и ссылки на Google Sheets — хранятся отдельно
-guardrail_dataset.csv
-db_csv/
-google_tables/
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
 
-# Скачанные веса и артефакты модели
-dele_guardrail_model/
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
 
-# Локальная база и логи
+# Operating system and editor files
+.DS_Store
+Thumbs.db
+.idea/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Local databases
 *.db
 *.sqlite
 *.sqlite3
+
+# Datasets
+db_csv/
+guardrail_dataset.csv
+data/*.csv
+data/*.jsonl
+data/*.parquet
+data/datasets/
+
+# Model weights and checkpoints
+models/
+checkpoints/
+dele_guardrail_model/
+dele_model/
+**/checkpoint-*/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+
+# Local caches and training logs
+.cache/
+runs/
+wandb/
+
+# Google Sheets links and local artifacts
+google_tables/
 *.log
-
-# Python и Jupyter
-__pycache__/
-*.py[cod]
 .ipynb_checkpoints/
-.venv/
-venv/
-
-# Секреты и файлы macOS
-.env
-.DS_Store
