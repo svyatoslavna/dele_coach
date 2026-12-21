@@ -21,6 +21,10 @@ YANDEX_CLOUD_FOLDER = os.getenv("YANDEX_CLOUD_FOLDER")
 if not YANDEX_CLOUD_FOLDER:
     raise RuntimeError("There is no YANDEX_CLOUD_FOLDER in .env")
 
+YANDEX_API_KEY = os.getenv("YANDEX_API_KEY")
+if not YANDEX_API_KEY:
+    raise RuntimeError("There is no YANDEX_API_KEY in .env")
+
 YANDEX_CLOUD_MODEL = "qwen4-35b-a3b/latest"
 RUBRIC_ID = "B1_WRITING"
 
