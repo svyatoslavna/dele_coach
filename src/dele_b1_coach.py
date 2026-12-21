@@ -1,4 +1,3 @@
-import getpass
 import json
 import sqlite3
 import time
@@ -184,10 +183,8 @@ def main():
         )
         return
 
-    api_key = getpass.getpass("Enter your Yandex AI Studio API key: ")
-
     client = openai.OpenAI(
-        api_key=api_key,
+        api_key=YANDEX_API_KEY,
         base_url="https://ai.api.cloud.yandex.net/v1",
         project=YANDEX_CLOUD_FOLDER,
         timeout=60.0,
