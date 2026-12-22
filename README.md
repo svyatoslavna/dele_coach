@@ -97,4 +97,4 @@ The guardrail weights are loaded from Hugging Face (`svyatoslavna/dele_model`). 
 
 The project currently focuses on DELE B1 writing. Its task database contains six tasks. LLM feedback and guardrail decisions should be checked critically, especially on long or adversarial submissions.
 
-**Future work includes adding a frontend, expanding the task bank and supported CEFR levels, and developing a listening practice component.**
+**Future work includes adding a frontend, expanding the task bank and supported CEFR levels, and developing a speaking practice component.**
